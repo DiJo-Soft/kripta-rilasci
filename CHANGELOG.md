@@ -1,0 +1,168 @@
+# Novità di Kripta
+
+Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
+
+## 0.08.0 — 21/12/2026
+
+**Aggiornamenti**: Kripta si aggiorna da sola, senza passare dagli store.
+
+- In **Informazioni** c'è **«Verifica aggiornamenti»**: mostra la versione installata, quella nuova e le sue novità.
+  **«Aggiorna»** scarica la versione nuova e la installa: su Android conferma il telefono, su Windows Kripta si chiude
+  e si riapre aggiornata, su Linux (AppImage) si riavvia.
+- Una volta al giorno, all'avvio, Kripta controlla da sola se c'è una versione nuova e lo dice con un avviso in
+  basso. Il controllo si può spegnere.
+- Dopo un aggiornamento Kripta mostra le **novità** della versione.
+- Kripta si collega a internet **solo** per leggere l'elenco delle versioni e scaricare gli aggiornamenti da GitHub:
+  non manda mai i tuoi dati. Ogni versione è firmata da DiJo-Soft e Kripta controlla la firma prima di installarla.
+- **Windows**: Kripta ora ha un **installatore**. **Linux**: Kripta è un **AppImage**, un solo file da avviare.
+- **Android, una volta sola**: la nuova versione è firmata con la chiave definitiva di DiJo-Soft e si installa solo
+  dopo aver tolto quella vecchia, che cancella le cassaforti del telefono. **Prima fai una copia di sicurezza** (menu
+  della cassaforte → «Copie e importazione»), poi installa la 0.08.0 e ripristina la copia dalla schermata iniziale.
+- Miglioramenti della sicurezza e correzioni minori.
+
+## 0.07.0 — 21/12/2026
+
+**Copie di sicurezza e importazione**: nel menu della cassaforte c'è «Copie e importazione».
+
+- **Fai una copia di sicurezza**: Kripta salva un file cifrato dove scegli tu (chiavetta, altro computer, cloud). Si
+  apre solo con la password principale e la chiave segreta del foglio di emergenza.
+- **Importa una copia**: scegli tu cosa fare. Si possono aggiungere le voci che mancano (anche quelle cancellate) e
+  sostituire le voci cambiate con la versione della copia; se non le sostituisci le tieni entrambe, e la più vecchia
+  prende «(copia del …)» nel titolo. Si possono anche eliminare le voci che nella copia non ci sono: prima Kripta
+  mostra quali sono e puoi eliminarle, tenerle o annullare. Serve la password di quando la copia è stata fatta,
+  oppure il codice di recupero.
+- **Ripristina da una copia**, dalla schermata iniziale: crei una nuova cassaforte dalla copia oppure la aggiungi a
+  una cassaforte che hai già. Se la cassaforte della copia è già sul dispositivo, la nuova è separata, con nome,
+  password e codici suoi (e un foglio di emergenza nuovo da stampare).
+- **Importa da un altro gestore di password**: il file CSV di Chrome, Edge, Firefox, Bitwarden, KeePass, KeePassXC,
+  1Password, LastPass, Proton Pass o Password di Apple si riconosce da solo; per gli altri CSV scegli tu le colonne.
+  Le voci già presenti non si ripetono. Scegli il **tipo** delle voci («Sito web» è già scelto per i file dei
+  browser) e un'**etichetta** da dare a tutte, per ritrovarle insieme (proposta: «Import-» con la data del giorno).
+  **Dopo l'importazione cancella il file CSV**: contiene le password in chiaro.
+- Nuovo tipo di voce **«Sito web (URL)»**, per le password dei siti internet.
+- **Svuota la cassaforte**, nel menu: elimina in una volta tutte le voci, oppure solo quelle con un'etichetta o di un
+  tipo (per esempio per rifare un'importazione). Si conferma con la password principale.
+- Nel menu della cassaforte c'è anche **«Togli questa cassaforte dal dispositivo»**.
+- Correzioni minori.
+
+## 0.06.1 — 21/12/2026
+
+- La lettura delle carte con la fotocamera è **più affidabile**: se non è sicura di quello che vede, non compila
+  niente invece di scrivere dati sbagliati. Le carte con le cifre in rilievo spesso non si leggono: si scrivono a mano.
+- Dopo la lettura compare una finestra con **tutto quello che è stato letto**, numero compreso, da confrontare con la
+  carta prima di salvare.
+- Nelle carte c'è il campo **IBAN** (per le carte con un conto, come le prepagate con IBAN) e la fotocamera lo legge:
+  se l'IBAN è sul retro, basta inquadrare anche quello.
+- Nella schermata della fotocamera c'è il pulsante **«Luce»** per accendere la torcia e, se dopo qualche secondo non
+  legge niente, un suggerimento su cosa provare.
+- Correzioni minori.
+
+## 0.06.0 — 20/12/2026
+
+**Scansione delle carte**: su Android si inquadra la carta con la fotocamera e Kripta compila il modulo.
+
+- Nel modulo di una carta c'è il pulsante **«Scansiona la carta»**: si inquadra il lato con il numero e Kripta legge
+  **numero, scadenza e titolare**. Il **CVV e il PIN si scrivono sempre a mano**.
+- I dati letti finiscono nel modulo: **controllali prima di salvare**. Niente si salva da solo.
+- La lettura avviene **tutta sul telefono**: l'immagine non esce mai dal dispositivo e non si salva. Kripta su
+  Android **non ha nemmeno il permesso di andare su Internet**.
+- Il permesso della fotocamera si chiede alla prima scansione; se lo neghi, Kripta spiega dove darlo.
+- Sui computer le carte si continuano a scrivere a mano. Su iPhone e iPad la scansione arriverà con le versioni
+  Apple.
+
+## 0.05.0 — 20/12/2026
+
+**Impronta, volto e Windows Hello**: la cassaforte si apre senza scrivere la password principale.
+
+- **Sblocco con impronta o volto su Android** e con **Windows Hello** su Windows (volto, impronta o PIN di Windows
+  Hello). Si attiva dal menu della cassaforte. Su Linux si continua con la password.
+- La chiave resta chiusa nell'**hardware sicuro** del dispositivo e si usa solo dopo che il sistema ti ha riconosciuto:
+  non è un semplice «sì» davanti alla schermata. Il file della cassaforte non cambia.
+- Su Android valgono solo impronta e volto sicuri, non il PIN o la sequenza del telefono.
+- Se sul telefono **si aggiunge un'impronta o un volto, lo sblocco si spegne da solo**: si apre con la password e lo
+  si riattiva nelle impostazioni (da lì valgono tutte le impronte presenti). Chi preferisce può spegnere questo
+  controllo.
+- **Ogni 14 giorni Kripta chiede comunque la password principale**, per non dimenticarla. Si può scegliere ogni 7,
+  14 o 30 giorni, oppure mai (con un avviso: senza password e senza foglio di emergenza i dati non si recuperano).
+- Dopo un recupero con il codice del foglio di emergenza lo sblocco si spegne; togliendo la cassaforte dal
+  dispositivo si cancella anche la sua chiave.
+
+## 0.04.0 — 20/12/2026
+
+Le **voci**: da questa versione si salvano davvero password, carte, conti e codici. È ancora una versione di prova:
+non ci sono copie di sicurezza (arrivano con la 0.07.0), quindi niente password importanti.
+
+- **Cinque tipi di voce**: accessi a siti e app (utente, password, indirizzo), carte (titolare, numero, scadenza,
+  codice di sicurezza, PIN), conti bancari (banca, intestatario, IBAN, BIC), PIN e codici, note riservate.
+- Ogni voce ha **note**, una **cartella**, delle **etichette** e **campi aggiuntivi** liberi, che si possono rendere
+  nascosti.
+- Le voci nuove partono con un **modello di note** da completare (per la carta, per esempio, «Numero per bloccare la
+  carta:»); le righe lasciate vuote spariscono quando si salva.
+- I campi si **sistemano da soli** mentre si scrive: numero della carta e IBAN a gruppi di 4, scadenza nella forma
+  MM/AA con la barra automatica, solo cifre per codice di sicurezza e PIN, maiuscole per IBAN e BIC.
+- **Controlli prima di salvare**: cifre di controllo dell'IBAN, mese della scadenza, lunghezza di codice di sicurezza
+  e PIN. Se qualcosa non va, il modulo scorre fino al campo da correggere. Un numero di carta insolito (per esempio
+  di una carta fedeltà) dà solo un avviso arancione e si può salvare lo stesso.
+- **Elenco** in ordine di titolo con **ricerca** (senza badare a maiuscole e accenti) e **filtri** per cartella ed
+  etichetta. La ricerca non guarda mai dentro password, PIN e codici; delle carte si vedono solo le ultime 4 cifre.
+- **Scheda della voce**: i campi segreti si vedono a puntini, con l'occhio per mostrarli; ogni campo ha il pulsante
+  **Copia**. Da qui si modifica o si elimina la voce (con conferma). Uscendo senza salvare, Kripta chiede conferma.
+- **Generatore di password**: caratteri casuali (lunghezza, maiuscole, minuscole, cifre, simboli, senza caratteri che
+  si confondono) oppure parole inglesi facili da ricordare, con l'indicazione di quanto è robusta. Si apre dal menu e
+  dal dado nel campo password.
+- **Appunti più protetti**: su Android quello che Kripta copia è segnato come riservato e non compare nell'anteprima
+  degli appunti; su Windows non finisce nella cronologia degli appunti né negli appunti sincronizzati nel cloud. Come
+  prima, Kripta svuota gli appunti dopo 30 secondi o quando si blocca; se sono occupati da un altro programma lo dice.
+- Nei campi «ripeti la password» il bordo resta **rosso finché le due password non coincidono**, poi diventa verde.
+- Su Windows la stampa del foglio di emergenza non chiude più l'app (succedeva scegliendo «Microsoft Print to PDF»).
+
+## 0.03.0 — 19/12/2026
+
+Le prime schermate vere: si crea e si apre la propria **cassaforte**. Non si possono ancora salvare password
+(arrivano con la 0.04.0).
+
+- **Creazione della cassaforte** con il proprio nome e una **password principale** di almeno 10 caratteri, da
+  scrivere due volte; l'occhio la mostra e il contatore dei caratteri aiuta a confrontare i due campi.
+- **Foglio di emergenza** da stampare, con la chiave segreta e il codice di recupero: Kripta non fa proseguire finché
+  non si conferma di averlo conservato. Il foglio va alla finestra di stampa del sistema, dove si può anche salvare
+  come PDF se il sistema lo permette; Kripta da sola non lo salva mai.
+- I due codici del foglio si possono **copiare**: Kripta svuota gli appunti dopo 30 secondi o quando si blocca.
+- **Apertura** con la password principale; **più cassaforti** sullo stesso dispositivo, ognuna con il suo nome e la
+  sua password.
+- **Password dimenticata**: con il codice di recupero si sceglie una password nuova senza perdere i dati, e si stampa
+  subito un nuovo foglio (il vecchio non vale più).
+- **Cambio della password principale** e **nuovo foglio di emergenza** dal menu.
+- **Blocco automatico** dopo 5 minuti senza usare l'app. Si può passare a un'altra app e tornare senza doverla
+  riaprire; se si torna dopo più di 5 minuti, la cassaforte è bloccata.
+- Su Android il contenuto di Kripta non si vede nell'elenco delle app recenti e non finisce nelle copie automatiche
+  di Google.
+- La chiave segreta di ogni cassaforte è custodita dall'archivio protetto del sistema (Android, Windows, Linux).
+- Si può togliere una cassaforte dal dispositivo, confermando con la sua password.
+
+## 0.02.0 — 19/12/2026
+
+Il **motore di cifratura**: la parte che protegge le password. Non ci sono ancora schermate nuove (arrivano con la
+0.03.0), **non si possono ancora salvare password** dall'app.
+
+- Le password si custodiranno in un solo file cifrato (la «cassaforte») con algoritmi collaudati: Argon2id per la
+  password principale, XChaCha20-Poly1305 per i dati (libreria libsodium).
+- Per aprire la cassaforte servono la **password principale** (almeno 10 caratteri) e la **chiave segreta** del
+  dispositivo: chi trova il file nel cloud, senza la chiave segreta, non può nemmeno tentare di indovinare la password.
+- **Codice di recupero** per il foglio di emergenza, se si dimentica la password. Dopo un recupero si sceglie una
+  password nuova e si stampa obbligatoriamente un foglio nuovo: il vecchio codice non vale più.
+- Nel file non si legge niente in chiaro, nemmeno il nome dell'utente o quante password contiene; il nome del file
+  nel cloud è neutro.
+- Un file rovinato, manomesso o sostituito con una copia vecchia viene rifiutato.
+- Controllato con valori calcolati da strumenti indipendenti e con molte prove di manomissione.
+
+## 0.01.0 — 19/12/2026
+
+Prima anteprima: le fondamenta dell'app, **non si possono ancora salvare password**.
+
+- Kripta si apre su Windows, Android e Linux (le versioni per iPhone, iPad e Mac arriveranno più avanti).
+- Schermata iniziale con il marchio di Kripta, la versione e l'avviso che l'app è ancora in sviluppo.
+- Pagina **Informazioni**: cos'è Kripta, versione, licenza (gratuita per uso privato) e logo DiJo-Soft.
+- Testi in **inglese** e **italiano**: Kripta usa la lingua del dispositivo, e l'inglese se la lingua non è
+  disponibile.
+- Tema **chiaro e scuro**, che segue l'impostazione del dispositivo.
+- Icona provvisoria, ricavata dal marchio attuale.
