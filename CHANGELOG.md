@@ -2,6 +2,22 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.09.0 — 21/12/2026
+
+- **Carte fedeltà**: nuovo tipo di voce con il nome del negozio, il numero, il formato del codice (codice a barre o QR)
+  e un colore. Il numero si legge con la fotocamera del telefono, oppure si scrive a mano.
+- **Carte fedeltà senza sblocco**: dalla schermata iniziale, con «Carte fedeltà», si vedono subito le carte da mostrare
+  alla cassa, senza password. Un tocco apre il codice a tutto schermo, con la luminosità al massimo. Le carte si
+  aggiungono e si cambiano dentro la cassaforte; se sul dispositivo ci sono più cassaforti si sceglie di chi vedere le
+  carte.
+- **Reti WiFi**: nuovo tipo di voce con il nome della rete, la password e la sicurezza. Si compila leggendo con la
+  fotocamera il QR WiFi condiviso o l'etichetta sotto il router; dalla voce si può mostrare il QR da far inquadrare a
+  un ospite.
+- **Importazione CSV con il tipo**: nel modello di Kripta, da salvare in «Copie di sicurezza», ogni riga dice il tipo
+  di voce (accesso, sito, carta, conto, codice, nota, carta fedeltà, WiFi), così si importano voci di ogni tipo.
+- Le voci create con una versione più recente di Kripta si conservano e si vedono, con l'invito ad aggiornare.
+- Aggiornamenti delle funzionalità.
+
 ## 0.08.1 — 21/12/2026
 
 - **Filtri per tipo** sopra l'elenco delle voci (Accessi, Siti web, Carte…): mostrano tutte le voci di quel tipo, anche
