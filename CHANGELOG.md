@@ -2,6 +2,12 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.08.1 — 21/12/2026
+
+- **Filtri per tipo** sopra l'elenco delle voci (Accessi, Siti web, Carte…): mostrano tutte le voci di quel tipo, anche
+  quelle senza cartella o etichetta. Prima c'erano solo i filtri per cartella ed etichetta.
+- Correzioni minori.
+
 ## 0.08.0 — 21/12/2026
 
 **Aggiornamenti**: Kripta si aggiorna da sola, senza passare dagli store.
