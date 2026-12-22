@@ -2,6 +2,13 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.10.3 — 22/12/2026
+
+- **Nuovo tipo di voce «Chiave o token»**: per i token di accesso (per esempio quelli di GitHub), le chiavi API e le
+  chiavi SSH o GPG. La chiave si incolla anche su più righe e resta coperta finché non si tocca l'occhio; ci sono
+  anche chiave pubblica, passphrase, impronta, data di scadenza e indirizzo. Funziona anche con il CSV di Kripta.
+- Correzioni minori.
+
 ## 0.10.2 — 22/12/2026
 
 - **Lettura delle righe «<<<» più affidabile**: prima sulle carte vere non riusciva quasi mai; ora tollera i «<<<»
