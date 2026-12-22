@@ -2,6 +2,15 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.09.1 — 22/12/2026
+
+- **Condivisione delle carte fedeltà** con un'altra Kripta: dal menu di una carta («Condividi questa carta») o da
+  «Copie di sicurezza» («Condividi le carte fedeltà», tutte insieme). Kripta mostra un QR da far inquadrare oppure
+  salva un file da mandare con qualunque mezzo, più un **codice di lettura** da comunicare a parte: senza il codice
+  le carte non si leggono. Passano solo negozio, numero, formato e colore, mai le note.
+- **Ricevi carte fedeltà** in «Copie di sicurezza»: si inquadra il QR o si apre il file, si scrive il codice e si
+  aggiungono le carte; quelle già presenti non si duplicano.
+
 ## 0.09.0 — 21/12/2026
 
 - **Carte fedeltà**: nuovo tipo di voce con il nome del negozio, il numero, il formato del codice (codice a barre o QR)
