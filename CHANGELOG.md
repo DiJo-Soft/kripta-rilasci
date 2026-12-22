@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.10.1 — 22/12/2026
+
+- **Esportazione in CSV (non cifrato)**, in Copie di sicurezza: per correggere molte voci insieme in un foglio di
+  calcolo. Si scelgono i tipi di voce, la cartella, l'etichetta o una ricerca. Password, PIN, CVV, numeri delle
+  carte e codici ci sono solo se si accende l'apposito interruttore. Il file non è cifrato: si esporta a proprio
+  rischio e va cancellato appena finito. Rientra con «Importa da CSV».
+- **Documenti nel CSV di Kripta**: si possono importare ed esportare anche i documenti (senza le foto); il modello
+  di importazione ha una riga di esempio per i documenti.
+- Miglioramenti della sicurezza.
+
 ## 0.10.0 — 22/12/2026
 
 - **Documenti**: nuovo tipo di voce «Documento» per carta d'identità, patente, passaporto, tessera sanitaria,
