@@ -2,6 +2,17 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.10.4 — 22/12/2026
+
+- **Lettura da un'immagine**, su tutti i sistemi, anche sui computer: nel modulo di una carta e in quello di un
+  documento il pulsante «Da un'immagine» legge una foto già fatta, una scansione o una schermata e compila i campi
+  (numero, scadenza e titolare della carta; righe «<<<»; dati stampati della tessera sanitaria). Tutto resta sul
+  dispositivo; poi conviene cancellare la foto. Su Linux serve il programma Tesseract (Kripta spiega come installarlo).
+- **Le letture non cancellano più quello che hai scritto**: fotocamera, immagine, chip NFC e codici compilano subito
+  i campi vuoti; se un campo ha già un valore diverso, Kripta mostra il valore attuale e quello letto e ti fa
+  scegliere, campo per campo, se sostituirlo o tenere il vecchio.
+- Correzioni minori.
+
 ## 0.10.3 — 22/12/2026
 
 - **Nuovo tipo di voce «Chiave o token»**: per i token di accesso (per esempio quelli di GitHub), le chiavi API e le
