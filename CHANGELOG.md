@@ -2,6 +2,25 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.10.0 — 22/12/2026
+
+- **Documenti**: nuovo tipo di voce «Documento» per carta d'identità, patente, passaporto, tessera sanitaria,
+  permesso di soggiorno e altri, con i campi giusti per ognuno (numero, intestatario, date, codice fiscale…). Restano
+  cifrati dentro la cassaforte, pronti se un documento si perde.
+- **Pulsante «Documenti»** in cima alla cassaforte aperta: i documenti a schede grandi, con la prima foto e la
+  scadenza (in rosso se è passata).
+- **Foto di fronte e retro** dei documenti, cifrate nella cassaforte: sul telefono si scattano con la fotocamera
+  dentro Kripta (non finiscono nella galleria), oppure si sceglie un file. Un tocco le apre a tutto schermo.
+- **Lettura delle righe «<<<»** di carta d'identità e passaporto con la fotocamera: numero, intestatario, nascita,
+  scadenza e nazionalità si compilano da soli (solo se tutte le cifre di controllo tornano).
+- **Lettura del chip NFC** di carta d'identità elettronica e passaporto sui telefoni Android, con il numero di
+  accesso (CAN) o con i dati delle righe «<<<»: i dati arrivano dal chip, che ne garantisce l'integrità.
+- **Codice fiscale** dal codice a barre della tessera sanitaria, con il controllo dell'ultimo carattere.
+- **Ordine delle cartelle e delle etichette**: dal menu della cassaforte si trascinano per mettere prima quelle più
+  usate; l'ordine si salva nella cassaforte.
+- **Licenze delle librerie** in Informazioni.
+- Correzioni minori.
+
 ## 0.09.1 — 22/12/2026
 
 - **Condivisione delle carte fedeltà** con un'altra Kripta: dal menu di una carta («Condividi questa carta») o da
