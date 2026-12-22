@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.10.2 — 22/12/2026
+
+- **Lettura delle righe «<<<» più affidabile**: prima sulle carte vere non riusciva quasi mai; ora tollera i «<<<»
+  letti male e aspetta finché tutte le cifre di controllo tornano. La fotocamera dice dove sono le righe (sul retro
+  della carta d'identità).
+- **Foto del fronte e del retro**: i pulsanti chiedono prima il fronte e poi il retro, e sotto ogni foto c'è scritto
+  quale lato è.
+- **Dove si trova il CAN**: le 6 cifre in basso a destra sul fronte della carta d'identità.
+- **Tessera sanitaria: lettura dei dati stampati** con la fotocamera (fronte o retro): codice fiscale, intestatario,
+  data di nascita, scadenza e numero della tessera.
+- **Carte di pagamento: lettura con l'NFC** sui telefoni Android: appoggiando la carta al telefono si compilano
+  numero, scadenza e, se la carta lo dice, il titolare. CVV e PIN non sono nel chip e vanno scritti a mano.
+- Correzioni minori.
+
 ## 0.10.1 — 22/12/2026
 
 - **Esportazione in CSV (non cifrato)**, in Copie di sicurezza: per correggere molte voci insieme in un foglio di
