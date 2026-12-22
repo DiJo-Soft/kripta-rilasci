@@ -2,6 +2,23 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.11.0 — 22/12/2026
+
+- **Sincronizzazione tra i tuoi dispositivi**: dal menu della cassaforte, «Sincronizzazione», colleghi la cassaforte a
+  una **cartella** (anche su Android, o la cartella di Dropbox, Drive, OneDrive o Syncthing del computer, una cartella
+  di rete o un disco condiviso dal router) oppure a un **server WebDAV** (Nextcloud, NAS, router). Da questo
+  dispositivo esce solo il file cifrato.
+- Kripta sincronizza **da sola** quando apri la cassaforte, dopo ogni modifica e appena il collegamento torna; c'è
+  anche «Sincronizza ora». Un'icona in alto dice se è tutto aggiornato.
+- Le modifiche fatte su più dispositivi **si uniscono voce per voce** senza perdere niente. Se la stessa voce è stata
+  cambiata in modo diverso su due dispositivi, Kripta le tiene tutte e due, ti mostra le differenze e ti fa scegliere
+  quale tenere. Anche un cambio della password principale arriva sugli altri dispositivi.
+- **Collegare un altro dispositivo**: su quello già collegato «Collega un dispositivo» mostra un codice QR; su quello
+  nuovo, dalla schermata iniziale, «Collega una cassaforte» lo legge, poi scrivi la password principale. Senza
+  fotocamera si sceglie lo stesso luogo e si scrive la chiave segreta dal foglio di emergenza.
+- Con un server WebDAV senza cifratura (HTTP) Kripta spiega prima la differenza e il rischio e chiede il tuo consenso.
+- Miglioramenti della sicurezza.
+
 ## 0.10.5 — 22/12/2026
 
 - **Lettura di tutti i documenti**: «Da un'immagine» c'è per ogni genere di documento, e per la **patente** riconosce
