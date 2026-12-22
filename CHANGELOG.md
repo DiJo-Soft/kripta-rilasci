@@ -2,6 +2,16 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.10.5 — 22/12/2026
+
+- **Lettura di tutti i documenti**: «Da un'immagine» c'è per ogni genere di documento, e per la **patente** riconosce
+  numero, intestatario, nascita, rilascio, scadenza, ente e categorie. Sul telefono, per la patente e gli altri
+  documenti, c'è anche **«Fotografa e leggi»**: scatti una foto, Kripta ne legge i dati e la foto non si conserva.
+- **Carte fedeltà e WiFi da un'immagine**: da una foto o da una schermata Kripta legge il codice della carta (per
+  esempio quello sotto il codice a barre) oppure il QR o l'etichetta del router.
+- Su Linux la lettura delle immagini è più precisa.
+- Correzioni minori.
+
 ## 0.10.4 — 22/12/2026
 
 - **Lettura da un'immagine**, su tutti i sistemi, anche sui computer: nel modulo di una carta e in quello di un
