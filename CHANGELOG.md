@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.11.1 — 24/12/2026
+
+- **Sincronizzazione più affidabile**: se la cartella o il server non rispondono (per esempio la cartella di Dropbox
+  sul telefono), Kripta non resta più «in corso» per sempre: avvisa e riprova da sola dopo un paio di minuti.
+- Le **voci da controllare** dopo un conflitto si vedono su **tutti** i dispositivi, anche dopo aver bloccato la
+  cassaforte o riavviato l'app, e la scelta fatta su uno vale per tutti. Per ogni versione vedi da quale dispositivo
+  arriva e quando è stata modificata.
+- Se Dropbox, Drive, OneDrive o Syncthing creano una «copia in conflitto» del file della cassaforte, Kripta la unisce
+  da sola e poi la toglie: non si perde niente.
+- Nella sincronizzazione con una cartella puoi scegliere anche direttamente la cartella «Kripta». Sul telefono la
+  schermata dice di quale app è la cartella scelta (per esempio Dropbox).
+- Pulsante **«Incolla»** accanto ai campi della chiave segreta e del codice di recupero.
+- Miglioramenti della sicurezza.
+
 ## 0.11.0 — 22/12/2026
 
 - **Sincronizzazione tra i tuoi dispositivi**: dal menu della cassaforte, «Sincronizzazione», colleghi la cassaforte a
