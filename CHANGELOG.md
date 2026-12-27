@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.12.1 — 27/12/2026
+
+- **Sincronizzazione con Google Drive** direttamente da Kripta, senza l'app Drive: nella schermata della
+  sincronizzazione scegli «Sincronizza con Google Drive», accedi con il tuo account nella pagina di Google che si apre
+  nel browser e consenti a Kripta. Kripta non vede la password di Google e vede solo i file che crea lei: nel tuo
+  Drive fa una cartella «Kripta», dove va soltanto la cassaforte cifrata.
+- Sul telefono, se il browser non torna da solo a Kripta, tocca «Il browser non torna a Kripta? Prova in un altro
+  modo».
+- Se togli il permesso dalle impostazioni del tuo account Google, Kripta lo dice e ti propone «Ricollega Google
+  Drive»; «Smetti di sincronizzare» toglie anche il permesso presso Google.
+- Se prima usavi una cartella di Google Drive, passa a Google Drive tutti i tuoi dispositivi e poi cancella tu il file
+  vecchio: Kripta non lo vede, e nel Drive potresti vedere due cartelle «Kripta».
+- Miglioramenti della sicurezza.
+
 ## 0.12.0 — 27/12/2026
 
 - **Sincronizzazione con Dropbox** direttamente da Kripta, senza l'app di Dropbox: nella schermata della
