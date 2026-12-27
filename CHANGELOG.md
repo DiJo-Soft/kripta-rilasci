@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.14.0 — 27/12/2026
+
+- Al primo avvio Kripta mostra le **condizioni d'uso**, da leggere e accettare (in italiano o in inglese). Si possono
+  rileggere quando si vuole da Informazioni → «Condizioni d'uso». Anche l'installatore per Windows le mostra.
+
 ## 0.13.0 — 27/12/2026
 
 - Kripta parla anche **spagnolo, francese, tedesco e portoghese**: si apre nella lingua del dispositivo, altrimenti in
