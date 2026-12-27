@@ -2,6 +2,19 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.12.0 — 27/12/2026
+
+- **Sincronizzazione con Dropbox** direttamente da Kripta, senza l'app di Dropbox: nella schermata della
+  sincronizzazione scegli «Sincronizza con Dropbox», accedi con il tuo account nella pagina di Dropbox che si apre nel
+  browser e consenti a Kripta. Kripta non vede la password di Dropbox e usa solo la sua cartella (App/Kripta), dove
+  va soltanto la cassaforte cifrata.
+- Se il browser non torna da solo a Kripta, puoi accedere incollando il codice che mostra Dropbox.
+- Se togli il permesso dalle impostazioni di Dropbox, Kripta lo dice e ti propone «Ricollega Dropbox»; «Smetti di
+  sincronizzare» toglie anche il permesso presso Dropbox.
+- Se prima usavi una cartella di Dropbox, passa a Dropbox tutti i tuoi dispositivi e poi cancella tu il file vecchio:
+  Kripta non lo vede.
+- Miglioramenti della sicurezza.
+
 ## 0.11.1 — 24/12/2026
 
 - **Sincronizzazione più affidabile**: se la cartella o il server non rispondono (per esempio la cartella di Dropbox
