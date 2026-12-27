@@ -2,6 +2,17 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.13.0 — 27/12/2026
+
+- Kripta parla anche **spagnolo, francese, tedesco e portoghese**: si apre nella lingua del dispositivo, altrimenti in
+  inglese. Anche l'installatore per Windows è in queste lingue.
+- **Accessibilità**: le foto dei documenti e il codice delle carte fedeltà hanno una descrizione per i lettori di
+  schermo, e la scelta del colore di una carta dice quale colore è selezionato. Le schermate principali restano
+  leggibili anche con il testo ingrandito.
+- Le istruzioni per riportare in Kripta un CSV corretto e per ricevere le carte fedeltà ora citano i pulsanti con il
+  loro nome esatto.
+- Correzioni minori.
+
 ## 0.12.1 — 27/12/2026
 
 - **Sincronizzazione con Google Drive** direttamente da Kripta, senza l'app Drive: nella schermata della
