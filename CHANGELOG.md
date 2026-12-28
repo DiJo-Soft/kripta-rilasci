@@ -2,6 +2,25 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.16.0 — 28/12/2026
+
+- **Testamento** (menu → «Testamento»): una cassaforte speciale per le persone che scegli, i tuoi **eredi**. Le voci
+  che segni «Nel Testamento» (in Modifica) ci si copiano da sole e restano aggiornate, anche i documenti con le loro
+  foto; ci puoi scrivere anche la **lettera per chi resta**, con un modello pronto.
+- Gli eredi ricevono subito il Testamento con l'invito, come una cassaforte condivisa, ma possono aprirlo **solo dopo
+  un certo numero di giorni senza che tu sblocchi Kripta** (60 di base, da 7 a 365): ogni sblocco fa ripartire il
+  conto. Nell'elenco delle cassaforti condivise vedono fra quanti giorni potranno aprirlo.
+- Per aprirlo serve internet (Kripta controlla l'ora lì) e **lo saprai**: Kripta ti avvisa con una notifica quando un
+  erede lo apre. Ti avvisa anche 14, 7 e 1 giorno prima della scadenza, perché tu possa rimandarla sbloccando l'app.
+- **Busta** facoltativa: per aprire il Testamento serve anche il **foglio del Testamento**, da stampare e affidare
+  per esempio a un notaio. Il codice del foglio si scrive, si incolla o si legge dal suo QR.
+- Nelle impostazioni del Testamento è spiegato chiaramente anche cosa non può garantire.
+- Nel foglio di emergenza, accanto alla chiave segreta e al codice di recupero, c'è anche il loro codice QR. Sul
+  telefono, nei campi dove vanno scritti, il nuovo pulsante accanto a «Incolla» li legge con la fotocamera: non
+  serve più copiarli a mano. Per avere i QR si stampa un foglio nuovo dal menu → «Nuovo foglio di emergenza»
+  (il codice di recupero cambia e quello del foglio vecchio non vale più).
+- Miglioramenti della sicurezza e aggiornamenti delle funzionalità.
+
 ## 0.15.0 — 28/12/2026
 
 - **Cassaforti condivise**: una cassaforte in comune con familiari o colleghi (menu → «Cassaforti condivise»). Chi la
