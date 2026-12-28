@@ -2,6 +2,11 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.16.1 — 28/12/2026
+
+- In Informazioni c'è **«Sostieni Kripta»**: se Kripta ti è utile, il pulsante «Dona» apre nel browser la pagina delle
+  donazioni di DiJo-Soft (con Ko-fi). È facoltativo e Kripta non registra niente.
+
 ## 0.16.0 — 28/12/2026
 
 - **Testamento** (menu → «Testamento»): una cassaforte speciale per le persone che scegli, i tuoi **eredi**. Le voci
