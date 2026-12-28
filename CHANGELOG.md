@@ -2,6 +2,27 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.17.0 — 28/12/2026
+
+- **Aggiorna Kripta su tutti i tuoi dispositivi.** Dopo un cambio di password o un nuovo foglio di emergenza fatto
+  con questa versione, le versioni precedenti non riescono più ad aprire la cassaforte.
+- Quando cambi la password, stampi un nuovo foglio di emergenza o completi un recupero, cambia anche la chiave
+  interna della cassaforte: chi aveva la password vecchia o un foglio vecchio non legge ciò che scrivi dopo. Gli altri
+  tuoi dispositivi ti chiedono la password nuova alla sincronizzazione successiva; lì puoi scrivere anche il codice di
+  recupero.
+- Prima di questi cambi Kripta prende le modifiche dal cloud; se il cloud non risponde ti avvisa e chiede conferma.
+- Se nel cloud c'è una cassaforte che non si apre, «Rimetti la mia» chiede una password nuova e la stampa di un
+  nuovo foglio di emergenza. Se qualcuno mette nel cloud una chiave sconosciuta, Kripta te lo dice e non la usa.
+- Nelle cassaforti create prima di questa versione, Kripta propone di stampare un nuovo foglio di emergenza.
+- Il **Testamento** funziona anche quando i dispositivi non sono sincronizzati alla perfezione; la notifica
+  dell'apertura non mostra più il nome dell'erede.
+- Gli appunti si svuotano davvero anche con Kripta in secondo piano (Android) e sono segnati come riservati anche
+  su Linux.
+- Le immagini troppo grandi (oltre 100 megapixel le foto, 50 gli altri formati) vengono rifiutate con un messaggio.
+- Su Android, «Aggiorna» aspetta la conferma del sistema; se l'installazione non si può verificare, ti invita a
+  scaricare l'aggiornamento a mano.
+- Miglioramenti della sicurezza, aggiornamenti delle funzionalità e correzioni minori.
+
 ## 0.16.1 — 28/12/2026
 
 - In Informazioni c'è **«Sostieni Kripta»**: se Kripta ti è utile, il pulsante «Dona» apre nel browser la pagina delle
