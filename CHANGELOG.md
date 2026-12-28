@@ -2,6 +2,20 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.15.0 — 28/12/2026
+
+- **Cassaforti condivise**: una cassaforte in comune con familiari o colleghi (menu → «Cassaforti condivise»). Chi la
+  crea ne è il proprietario e sceglie per ogni persona se **può modificare** o **solo leggere**. Ognuno la apre con
+  la propria cassaforte, senza altre password, e la ritrova nel menu.
+- Per entrare in una condivisa mostri al proprietario «Il mio codice» (codice QR o testo, senza segreti) e confrontate
+  insieme l'**impronta**. Lui ti aggiunge e ti mostra l'**invito**: con «Entra con un invito» scegli la stessa cartella
+  condivisa o lo stesso server WebDAV e la cassaforte si apre.
+- Il proprietario può cambiare il ruolo di una persona o toglierla: chi viene tolto non legge più niente di nuovo.
+  Chi ha solo la lettura vede le voci ma non può aggiungerle, modificarle o eliminarle.
+- Le cassaforti condivise si sincronizzano con una cartella condivisa o con un server WebDAV (non con Dropbox e Google
+  Drive collegati direttamente).
+- Miglioramenti della sicurezza.
+
 ## 0.14.0 — 27/12/2026
 
 - Al primo avvio Kripta mostra le **condizioni d'uso**, da leggere e accettare (in italiano o in inglese). Si possono
