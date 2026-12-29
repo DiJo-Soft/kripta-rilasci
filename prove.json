@@ -1,0 +1,6 @@
+{
+  "formato": "kripta-prove-1",
+  "chiave": "kripta-rilasci-1",
+  "contenuto": "{\"numero\":1,\"emesso\":\"2026-12-29T09:04:23.332845\",\"versioni\":[{\"versione\":\"0.17.1\",\"prova\":1,\"build\":29,\"data\":\"2026-12-29\",\"novita\":{\"en\":[\"Test version 1: test channel for updates. This device now receives test versions and final versions.\"],\"it\":[\"Versione di prova 1: canale di prova degli aggiornamenti. Questo dispositivo ora riceve le versioni di prova e le definitive.\"]},\"file\":{\"android\":{\"nome\":\"Kripta-prova-0.17.1-1.apk\",\"dimensione\":122851281,\"impronta\":\"fb130dacd08e153e075750c2d28588dd549e6e41a94c354531165738d2f75ce9\"},\"windows\":{\"nome\":\"Kripta-prova-0.17.1-1-setup.exe\",\"dimensione\":15084545,\"impronta\":\"d835d794c2f1412642672f35b2895bfd5ba93da273ae026f958a399ac6282536\"},\"linux\":{\"nome\":\"Kripta-prova-0.17.1-1-x86_64.AppImage\",\"dimensione\":15510008,\"impronta\":\"034e913f27e2dac2c69bf7195d20ec3fdb8a8bd19f7c72049a89cb87a8e5ed1e\"}}}]}",
+  "firma": "HovUcoxXKI9ZHMF9ee/xlVfZmjExaFkGpO/4HcfJfPOnmLR2RcJDiHGlPfoZKnaJ8eIcYH2tClaHCPrOCwM6Bg=="
+}
