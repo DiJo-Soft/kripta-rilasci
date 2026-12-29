@@ -2,6 +2,10 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.17.1 — 29/12/2026
+
+- Aggiornamenti delle funzionalità.
+
 ## 0.17.0 — 28/12/2026
 
 - **Aggiorna Kripta su tutti i tuoi dispositivi.** Dopo un cambio di password o un nuovo foglio di emergenza fatto
