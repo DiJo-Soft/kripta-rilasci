@@ -2,6 +2,55 @@
 
 Ogni versione pubblicata ha qui la sua voce, scritta prima del tag e nello stesso commit. Le più recenti in cima.
 
+## 0.18.0 — 29/12/2026
+
+- **Codici a due fattori** (verifica in due passaggi): nelle voci di accesso e dei siti c'è il campo «Codice a due
+  fattori». Lo aggiungi leggendo il codice QR con la fotocamera del telefono (su Android anche da un'immagine),
+  incollando l'indirizzo `otpauth://` o scrivendo la chiave che ti mostra il sito; se il valore non va, Kripta ti dice
+  perché. Sono gestiti i codici a tempo (TOTP); quelli a contatore (HOTP) e di Steam no.
+- Nella scheda della voce vedi il codice di adesso in grande, con i secondi che restano; un tocco lo copia, e gli
+  appunti si svuotano da soli come per le password. La chiave resta nascosta: la vedi solo in Modifica, con l'occhio.
+- La prima volta che aggiungi un codice, Kripta ti ricorda che chi apre la cassaforte ha sia la password sia il codice.
+- I codici a due fattori arrivano anche dai file CSV di Bitwarden, 1Password, KeePassXC, LastPass, Proton Pass e
+  Password di Apple, e vanno nel CSV di Kripta (solo se scegli di includere password e codici).
+- **Reimportare il CSV di Kripta** non duplica più le voci: se accendi «Sostituisci le voci cambiate» quelle che ci
+  sono già si aggiornano con le colonne del file (le altre restano come sono); spento, come parte, si aggiungono come
+  voci nuove.
+- **Togliere una cassaforte dal dispositivo** non chiede più la password: basta confermare. Se ci sono modifiche non
+  ancora sincronizzate, o la cassaforte non si sincronizza, un avviso in rosso ti dice che cosa andrebbe perso per
+  sempre.
+- **Su Windows** Kripta legge le righe «<<<» dei documenti (carta d'identità, passaporto) anche da una foto o
+  un'immagine: il programma di lettura Tesseract è incluso e lavora tutto sul PC.
+- Quando aggiungi la **foto di un documento** (dalla fotocamera o da un file), Kripta ne legge anche i dati e
+  compila i campi. Mentre legge un'immagine lo vedi scritto, e se non trova niente una finestra ti spiega che cosa sa
+  leggere e come fare una foto migliore.
+- Le **righe «<<<»** dei documenti si leggono meglio: sul retro della carta d'identità italiana il numero letto con
+  lettere e cifre scambiate si corregge, il nome si controlla con il codice fiscale (che viene compilato anche lui), la
+  nazionalità letta male si corregge, e sul PC si leggono anche le righe che prima restavano a metà o rovinate dalla
+  scritta «ITALIA» che c'è sotto.
+- Dal **fronte della carta d'identità italiana** Kripta legge data e luogo di nascita, emissione, scadenza,
+  cittadinanza e, se si leggono bene, numero, cognome e nome.
+- **Cambia tipo**: in Modifica puoi cambiare il tipo di una voce, per esempio da conto ad accesso. I campi che il
+  nuovo tipo non ha diventano campi aggiuntivi, così non perdi niente; tornando al tipo di prima tornano al loro
+  posto. I documenti restano documenti.
+- **Solo etichette**: cartelle ed etichette facevano quasi lo stesso lavoro, quindi ora ci sono solo le etichette.
+  Ogni cartella è diventata un'etichetta con lo stesso nome (senza doppioni) e l'ordine che avevi scelto resta. Anche
+  le cartelle e i gruppi che arrivano dai CSV degli altri gestori diventano etichette.
+- **Sul PC, più voci insieme**: con «Seleziona voci», accanto alla ricerca, scegli le voci (anche tutte quelle
+  trovate con un filtro o una ricerca) e aggiungi o togli un'etichetta, oppure le elimini. Per eliminarle serve la
+  password principale, o Windows Hello se è attivo.
+- **Sul PC, da una voce all'altra**: nella scheda di una voce «Precedente» e «Prossima» (o i tasti freccia ← →)
+  passano fra le voci che vedi nell'elenco, per esempio solo quelle di un'etichetta. La barra dei filtri ha le frecce
+  per scorrere quando non ci sta tutta.
+- Se arrivano dal cloud voci nuove scritte con una password che hai già cambiato, non si perdono: entrano con
+  l'etichetta «Da controllare», così le guardi e, se non le riconosci, le elimini tutte insieme.
+- **Date più comode**: le date (documenti, scadenza delle chiavi) si scrivono a mano anche in breve, per esempio
+  `1/2/26` o `010226`, e uscendo dal campo diventano `01/02/2026`; accanto c'è l'icona del calendario, che si apre
+  sulla data già scritta.
+- **Nuovi contatti di DiJo-Soft**: il sito è https://dijo-soft.it/ e nelle condizioni d'uso ci sono
+  `info@dijo-soft.it` e `assistenza@dijo-soft.it`, con due righe su come viene trattata la posta.
+- Aggiornamenti delle funzionalità e correzioni minori.
+
 ## 0.17.1 — 29/12/2026
 
 - Aggiornamenti delle funzionalità.
